@@ -4,6 +4,16 @@ AssetGuard AI is a full-stack predictive maintenance platform for commercial bui
 
 ---
 
+## Live Deployment
+
+- **Frontend (Vercel):** https://asset-guard-zeta.vercel.app
+- **Backend API & Swagger Docs (Render):** https://assetguard-backend-hjde.onrender.com/docs
+- **Backend Health Check:** https://assetguard-backend-hjde.onrender.com/health
+
+*(Note: The Render free-tier backend spins down after 15 minutes of inactivity and may take ~40–50 seconds to respond on the first request.)*
+
+---
+
 ## Architecture & Tech Stack
 
 - **Frontend (`frontend/`)**: Next.js 14 (App Router), JavaScript, Tailwind CSS, Recharts, Lucide React, WebSockets.
@@ -103,7 +113,7 @@ The frontend starts on `http://localhost:3000`.
 | **Maintenance Manager** | `manager@assetguard.local` | `Manager@AssetGuard2026!` |
 | **Technician** | `technician@assetguard.local` | `Tech@AssetGuard2026!` |
 
-*(You can also click the quick-fill role buttons on `/login`.)*
+*(Enter credentials manually on `/login`, or register a new account by selecting a role on the **Register** tab.)*
 
 ---
 
